@@ -1,0 +1,59 @@
+{
+  "schema": "gh_relay_raw_v1",
+  "name": "v263a_bag_HM",
+  "tag": "HM",
+  "bytes": 404537539,
+  "sha256": "268f11fda3733c6cab10e4f02f706a110dd9b3abff5bde63b98caa9dd66998ea",
+  "parts": [
+    {
+      "name": "part_000",
+      "bytes": 41943040,
+      "sha256": "bfd576696ad223b0b19315bb6b917eac733c9223d310c0554aed8a347b91e3a4"
+    },
+    {
+      "name": "part_001",
+      "bytes": 41943040,
+      "sha256": "e59f968ebcfd5bdcd1248c5676d3e763690210405a834e699b527ff210132512"
+    },
+    {
+      "name": "part_002",
+      "bytes": 41943040,
+      "sha256": "b35e233350edf73a0bbf67dbc1d39c22609f7e113d69d70438b5bccef7dfe37f"
+    },
+    {
+      "name": "part_003",
+      "bytes": 41943040,
+      "sha256": "05ea54f7bf1a6be15b69aa393b83262e383b05b3e14afbeb62f55b3e2323e738"
+    },
+    {
+      "name": "part_004",
+      "bytes": 41943040,
+      "sha256": "1c88d2a62ec8f39d333c885e911d2f118aac2df4ee02f05ef3e05e0d81866bae"
+    },
+    {
+      "name": "part_005",
+      "bytes": 41943040,
+      "sha256": "b4335763c81e5e97eea6553feb59d581b82b47bb815e007176c41ed03aa18857"
+    },
+    {
+      "name": "part_006",
+      "bytes": 41943040,
+      "sha256": "39482df7de1c59f51cfbeccdad6efb68147edc2c2e1589f3ae885575558aae31"
+    },
+    {
+      "name": "part_007",
+      "bytes": 41943040,
+      "sha256": "b37612634a39635acdf865e5b8352ec8d2fa09fca346b02d7fb600daebeb9482"
+    },
+    {
+      "name": "part_008",
+      "bytes": 41943040,
+      "sha256": "5e3ccb7bcb9ade5a0c63117e6cf2b489971ab5da582e8fc4fa16abe07f0a8e8a"
+    },
+    {
+      "name": "part_009",
+      "bytes": 27050179,
+      "sha256": "125d05d4485059462dfd80fae5db93b87d10392f099ee00edc00155b988c24e8"
+    }
+  ]
+}

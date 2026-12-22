@@ -1,0 +1,88 @@
+{
+  "repo": "Pandafeng-HHU/projcet_colab",
+  "release_tag": "datasets-v1",
+  "release_id": 492840092,
+  "updated_at": "2026-12-22T21:30:06+0800",
+  "datasets": {
+    "SH": {
+      "tag": "SH",
+      "sequence": "Structure_Hard",
+      "asset_id": 921619866,
+      "name": "Structure_Hard.bag",
+      "bytes": 324636121,
+      "sha256": "a6d4255710b6b1dffd10c5f0f08bbe4331fa1f85e3ab1644100becf91cd39539",
+      "md5": "874194686701cbb4014356b6d4f2a256",
+      "download_url": "https://github.com/Pandafeng-HHU/projcet_colab/releases/download/datasets-v1/Structure_Hard.bag"
+    },
+    "HM": {
+      "tag": "HM",
+      "sequence": "HalfTank_Medium",
+      "asset_id": 921624239,
+      "name": "HalfTank_Medium.bag",
+      "bytes": 404537539,
+      "sha256": "268f11fda3733c6cab10e4f02f706a110dd9b3abff5bde63b98caa9dd66998ea",
+      "md5": "47db35638d50fe9e8073314281103b9e",
+      "download_url": "https://github.com/Pandafeng-HHU/projcet_colab/releases/download/datasets-v1/HalfTank_Medium.bag"
+    },
+    "HH": {
+      "tag": "HH",
+      "sequence": "HalfTank_Hard",
+      "asset_id": 921630304,
+      "name": "HalfTank_Hard.bag",
+      "bytes": 466998052,
+      "sha256": "4c41ccaa073e66a19caf522384062e67f778f555c568070ef0dd317e4fc700bf",
+      "md5": "2e9d0a7a7f793406e79f382e352d3b86",
+      "download_url": "https://github.com/Pandafeng-HHU/projcet_colab/releases/download/datasets-v1/HalfTank_Hard.bag"
+    },
+    "SE": {
+      "tag": "SE",
+      "sequence": "Structure_Easy",
+      "asset_id": 921635902,
+      "name": "Structure_Easy.bag",
+      "bytes": 504858180,
+      "sha256": "1f7de93b0b9b84f40a9d1f7f3713ed620f917cc6114e2d4cb295b238e998ce73",
+      "md5": "a82623521bffaed3a3ee694883d29d32",
+      "download_url": "https://github.com/Pandafeng-HHU/projcet_colab/releases/download/datasets-v1/Structure_Easy.bag"
+    },
+    "SM": {
+      "tag": "SM",
+      "sequence": "Structure_Medium",
+      "asset_id": 921655061,
+      "name": "Structure_Medium.bag",
+      "bytes": 776719214,
+      "sha256": "4cf8032a6096116b110fd1f7b546fad7ba00b477755e1444e9a049612df2690e",
+      "md5": "41f623053697e261e24a5d00764ba462",
+      "download_url": "https://github.com/Pandafeng-HHU/projcet_colab/releases/download/datasets-v1/Structure_Medium.bag"
+    },
+    "WH": {
+      "tag": "WH",
+      "sequence": "WholeTank_Hard",
+      "asset_id": 921683969,
+      "name": "WholeTank_Hard.bag",
+      "bytes": 1161528894,
+      "sha256": "bea67122a958ae5fa11fac195a3549a50bdb5727fc0c987b4f67077cd25be637",
+      "md5": "bbd6a076465b55ad44779cbd090ac336",
+      "download_url": "https://github.com/Pandafeng-HHU/projcet_colab/releases/download/datasets-v1/WholeTank_Hard.bag"
+    },
+    "HE": {
+      "tag": "HE",
+      "sequence": "HalfTank_Easy",
+      "asset_id": 921708873,
+      "name": "HalfTank_Easy.bag",
+      "bytes": 1294205245,
+      "sha256": "0c9aae82a3fec790ecd989edcdaaa2b71f03b6547c22cdf7643a0f36a571e9e8",
+      "md5": "df5c70e93b1ad33c8c6338a3634c904f",
+      "download_url": "https://github.com/Pandafeng-HHU/projcet_colab/releases/download/datasets-v1/HalfTank_Easy.bag"
+    },
+    "WM": {
+      "tag": "WM",
+      "sequence": "WholeTank_Medium",
+      "asset_id": 921753578,
+      "name": "WholeTank_Medium.bag",
+      "bytes": 1706681485,
+      "sha256": "220e0221a67ccbbdd02947637636a7bd541fa44a5340d5b559d352659b842040",
+      "md5": "07efcf9a1060792aa02805f23435098d",
+      "download_url": "https://github.com/Pandafeng-HHU/projcet_colab/releases/download/datasets-v1/WholeTank_Medium.bag"
+    }
+  }
+}

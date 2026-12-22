@@ -1,0 +1,49 @@
+{
+  "schema": "gh_relay_raw_v1",
+  "name": "v263a_bag_SH",
+  "tag": "SH",
+  "bytes": 324636121,
+  "sha256": "a6d4255710b6b1dffd10c5f0f08bbe4331fa1f85e3ab1644100becf91cd39539",
+  "parts": [
+    {
+      "name": "part_000",
+      "bytes": 41943040,
+      "sha256": "c3246ea500d95eab4bd6ae2ec7e5c13334a0cfea0bdb9059dd47ca75b568104a"
+    },
+    {
+      "name": "part_001",
+      "bytes": 41943040,
+      "sha256": "bb3a95c7c128fa36338a78f3e73cdfbe8405c284a5cce95df3aef52271b01018"
+    },
+    {
+      "name": "part_002",
+      "bytes": 41943040,
+      "sha256": "4523a3ab0a9fc18481581245ae2706f303c74f38d22514b7954af35b0e23ca9a"
+    },
+    {
+      "name": "part_003",
+      "bytes": 41943040,
+      "sha256": "7c70844ee6a1783c6a1e3bda103ca3d0a1a0023c5ba9ee2a9fd5acc24b4ecf08"
+    },
+    {
+      "name": "part_004",
+      "bytes": 41943040,
+      "sha256": "a18b0fcd2405325f845f4761e7b37c224e45beeb5bd27919fe68d4446da077f7"
+    },
+    {
+      "name": "part_005",
+      "bytes": 41943040,
+      "sha256": "70b318a03273915062045949f9e49e030ffb6ffc4042d89d4ba0ef8b1aa59c19"
+    },
+    {
+      "name": "part_006",
+      "bytes": 41943040,
+      "sha256": "e244eb5fbb42a022e1ec855a30a03d9ca2695eb481de088a8d3a5b701cec98b6"
+    },
+    {
+      "name": "part_007",
+      "bytes": 31034841,
+      "sha256": "a5af72ad637844ef7beae9bc00ba5576b3597e6f4e8b28387596e50628594128"
+    }
+  ]
+}
